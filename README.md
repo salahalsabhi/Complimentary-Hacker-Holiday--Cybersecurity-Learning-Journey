@@ -689,7 +689,7 @@ THM{fr33_app_fr33_d4t4!}
 
 ---
 
-LinkedIn:[]
+LinkedIn:[https://www.linkedin.com/feed/update/urn:li:activity:7488428765434462209/]
 
 X: [https://x.com/charisma1385/status/2082658662976237751]
 
